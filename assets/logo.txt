@@ -1,0 +1,7 @@
+================================================
+DP BOT
+Advanced Rule-Based AI Chatbot
+Version 2.0
+Created by Dilshan Pasindu
+Status : Online
+================================================

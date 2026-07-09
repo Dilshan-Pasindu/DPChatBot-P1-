@@ -80,7 +80,7 @@ while True:
         print("DP Bot: I like every color equally! 🌈")
 
     # Joke
-    elif user in ["joke", "Tell me a joke","tell me a joke"]:
+    elif user in ["joke", "Tell me a joke",]:
         print("DP Bot: Why do programmers prefer dark mode?")
         print("        Because light attracts bugs! 😂")
 
